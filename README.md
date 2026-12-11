@@ -20,6 +20,6 @@ Proyecto de automatización de pruebas funcionales para servicios REST sobre la 
 3. Visualizar el reporte HTML generado en:
    target/karate-reports/karate-summary.html
    <img width="959" height="534" alt="image" src="https://github.com/user-attachments/assets/9a03ee76-cc1d-4295-8caa-64b3a950d8cf" />
-<img width="959" height="388" alt="image" src="https://github.com/user-attachments/assets/f6ce46b1-59eb-42ac-a7e8-f54f03b36fd2" />
+   <img width="959" height="388" alt="image" src="https://github.com/user-attachments/assets/f6ce46b1-59eb-42ac-a7e8-f54f03b36fd2" />
 
 
