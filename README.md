@@ -13,8 +13,7 @@ Proyecto de automatización de pruebas funcionales para servicios REST sobre la 
 * `src/test/resources/karate-config.js`: Configuración global de la `baseUrl`.
 
 ## Ejecución de las Pruebas
-1. Clonar el repositorio:
-   git clone <URL-DE-TU-REPOSITORIO>
+1. Clonar el repositorio: `git clone https://github.com`
 2. Ejecutar las pruebas desde terminal o mediante Maven:
    mvn test
 3. Visualizar el reporte HTML generado en:
